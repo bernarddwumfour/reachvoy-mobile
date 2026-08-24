@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "ReachVoy",
+    "slug": "socialssync",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "socialssync",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@react-native-community/datetimepicker"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.socialssync.mobile"
+    },
+    "android": {
+      "package": "com.socialssync.mobile"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
